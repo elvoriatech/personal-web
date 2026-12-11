@@ -17,7 +17,6 @@ const OUT = "public/projects";
 
 const targets = [
   { slug: "guessto", url: "https://guessto.com" },
-  { slug: "mjcarros", url: "https://mjcarros-koblenz.guessto.com" },
   { slug: "retromotion", url: "https://retromotion.com" },
   { slug: "tpconnects", url: "https://tpconnects.com" },
   { slug: "dudiapp", url: "https://www.dudiapp.com" },

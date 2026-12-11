@@ -67,7 +67,7 @@ export const projects: Project[] = [
         "Transactional email",
       ],
       outcome:
-        "Live and taking orders. MJ Carros Koblenz runs its full digital menu and direct ordering on the platform today, and new venues onboard without new code.",
+        "Live in production and taking real orders. Each new venue gets its menu, ordering and payments through configuration alone, with no new code and no separate deployment.",
       relevance:
         "Proof that I can build a complete SaaS product — auth, billing, multi-tenancy and deployment — not only the AI layer. This is the foundation I reuse for AI MVPs.",
     },
@@ -170,20 +170,6 @@ export const projects: Project[] = [
       relevance:
         "Regulated, high-stakes transactions with many external systems — the level of engineering rigour I bring to AI systems that touch customer data and money.",
     },
-  },
-  {
-    name: "MJ Carros Koblenz",
-    slug: "mj-carros-koblenz",
-    category: "Restaurant Ordering",
-    context: "Built on Guessto",
-    blurb:
-      "A live venue running on the Guessto platform — full digital menu, allergen and diet filters, and direct ordering on its own subdomain.",
-    stack: ["Next.js", "Guessto"],
-    href: "https://mjcarros-koblenz.guessto.com",
-    image: "/projects/mjcarros.jpg",
-    status: "live",
-    tint: ["#1A1512", "#4A3222"],
-    featured: false,
   },
   {
     name: "DUDI",
